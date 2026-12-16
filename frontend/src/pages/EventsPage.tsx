@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import PageLayout from '../components/PageLayout'
 import EventCard from '../components/EventCard'
 import Reveal from '../components/Reveal'
-import JsonLd from '../components/JsonLd'
+// import JsonLd from '../components/JsonLd'
 import {
   filterEvents,
   getEventMonthOptions,
@@ -11,8 +11,8 @@ import {
   type EventPeriodFilter,
 } from '../data/events'
 import { useEvents } from '../lib/eventsStore'
-import { usePageSeo } from '../lib/seo'
-import { buildEventsListStructuredData } from '../lib/structuredData'
+// import { usePageSeo } from '../lib/seo'
+// import { buildEventsListStructuredData } from '../lib/structuredData'
 import { REVEAL_COLUMN_DELAY, revealItemDelay } from '../lib/revealMotion'
 import styles from './EventsPage.module.css'
 
@@ -28,12 +28,12 @@ export default function EventsPage() {
   const [period, setPeriod] = useState<EventPeriodFilter>('all')
   const [month, setMonth] = useState('')
 
-  usePageSeo({
-    title: 'Eventos e workshops',
-    description:
-      'Agenda de workshops, meetups e encontros da PyLadies Floripa em Florianópolis e online. Inscreva-se nos próximos eventos.',
-    path: '/eventos',
-  })
+  // usePageSeo({
+  //   title: 'Eventos e workshops',
+  //   description:
+  //     'Agenda de workshops, meetups e encontros da PyLadies Floripa em Florianópolis e online. Inscreva-se nos próximos eventos.',
+  //   path: '/eventos',
+  // })
 
   const upcomingCount = getUpcomingEvents(events).length
   const pastCount = getPastEvents(events).length
@@ -44,7 +44,7 @@ export default function EventsPage() {
     [events, query, period, month],
   )
 
-  const structuredData = useMemo(() => buildEventsListStructuredData(events), [events])
+  // const structuredData = useMemo(() => buildEventsListStructuredData(events), [events])
 
   const hasActiveFilters = Boolean(query.trim() || period !== 'all' || month)
 
@@ -56,7 +56,7 @@ export default function EventsPage() {
 
   return (
     <PageLayout>
-      <JsonLd id="events" data={structuredData} />
+      {/* <JsonLd id="events" data={structuredData} /> */}
       <section className={styles.page}>
         <div className="container">
           <Reveal variant="up" immediate>

@@ -1,4 +1,3 @@
-import type { Event } from '../data/events'
 import { SITE_NAME, SITE_URL } from './site'
 
 const ORGANIZATION = {
@@ -7,6 +6,7 @@ const ORGANIZATION = {
   url: SITE_URL,
 } as const
 
+/*
 function isOnlineLocation(location: string) {
   return location.toLowerCase() === 'online'
 }
@@ -58,6 +58,7 @@ export function buildEventsListStructuredData(events: Event[]) {
     })),
   }
 }
+*/
 
 export function buildHomeStructuredData(description: string, socialUrls: string[]) {
   return {
