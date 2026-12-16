@@ -6,7 +6,7 @@ import Home from './pages/Home'
 import ScrollToTop from './components/ScrollToTop'
 import { EventsProvider } from './lib/eventsStore'
 import NotFoundPage from './pages/NotFoundPage'
-import PortalPage from './pages/PortalPage'
+// import PortalPage from './pages/PortalPage'
 
 function App() {
     useEffect(() => {
@@ -27,7 +27,7 @@ function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/sobre" element={<AboutPage />} />
                 {/* <Route path="/eventos" element={<EventsPage />} /> */}
-                <Route path="/portal" element={<PortalPage />} />
+                {/* <Route path="/portal" element={<PortalPage />} /> */}
                 <Route path="*" element={<NotFoundPage />} />
             </Routes>
         </EventsProvider>
