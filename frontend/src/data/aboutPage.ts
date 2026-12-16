@@ -101,14 +101,14 @@ export const joinPaths = [
     //     external: false,
     //     cta: 'Ver eventos',
     //   },
-    {
-        title: 'Colabore com projetos',
-        description:
-            'PyBook, inclusão digital, open source e outros projetos. Confira a agenda e participe.',
-        href: '/eventos',
-        external: false,
-        cta: 'Ver projetos e eventos',
-    },
+    // {
+    //     title: 'Colabore com projetos',
+    //     description:
+    //         'PyBook, inclusão digital, open source e outros projetos. Confira a agenda e participe.',
+    //     href: '/eventos',
+    //     external: false,
+    //     cta: 'Ver projetos e eventos',
+    // },
 ] as const
 
 export const aboutProjects = [

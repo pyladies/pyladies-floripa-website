@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
 import PageLayout from '../components/PageLayout'
 import Button from '../components/Button'
 import { usePageSeo } from '../lib/seo'
@@ -27,9 +27,9 @@ export default function NotFoundPage() {
             <Button href="/" variant="teal">
               Ir para o início
             </Button>
-            <Link to="/eventos" className={styles.link}>
+            {/* <Link to="/eventos" className={styles.link}>
               Ver eventos
-            </Link>
+            </Link> */}
           </div>
         </div>
       </section>

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
 import { getUpcomingEvents } from '../data/events'
 import { useEvents } from '../lib/eventsStore'
 import EventCard from './EventCard'
@@ -19,9 +19,9 @@ export default function Events() {
         <Reveal variant="up">
           <div className={styles.header}>
             <h2 className={styles.title}>Próximos eventos</h2>
-            <Link to="/eventos" className={styles.viewAll}>
+            {/* <Link to="/eventos" className={styles.viewAll}>
               Ver todos os eventos
-            </Link>
+            </Link> */}
           </div>
         </Reveal>
 
@@ -47,9 +47,9 @@ export default function Events() {
               </p>
               <div className={styles.emptyActions}>
                 <Button href={signupFormUrl}>{communityCtaLabel}</Button>
-                <Link to="/eventos" className={styles.viewAll}>
+                {/* <Link to="/eventos" className={styles.viewAll}>
                   Ver eventos realizados
-                </Link>
+                </Link> */}
               </div>
             </div>
           </Reveal>
